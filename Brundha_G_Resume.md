@@ -1,7 +1,7 @@
 # BRUNDHA G
 
 **Full Stack Developer (Fresher)**  
-Dharmapuri, Tamil Nadu  
+Dharmapuri, Tamil Nadu
 📞 6369834966 | 📧 brundhagovind07@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/brundha-govind-84a604379/) | 🐙 [GitHub](https://github.com/Brundha-2004)  
 ⚡ [HackerRank](https://www.hackerrank.com/profile/brundhagovind07) | 💻 [LeetCode](https://leetcode.com/brundha_g)
@@ -45,7 +45,7 @@ Enthusiastic and detail-oriented Full Stack Developer (Fresher) with hands-on ex
 ## CERTIFICATIONS
 
 - **Full Stack Developer – GUVI**  
-  📄 [View Certificate](https://v2.zenciass.in/certificateDownload/oJVyZzqh32U8gkdfF?download=true)
+  📄 [View Certificate](https://v2.zenclass.in/certificateDownload/oJVyZzqh32U8gkdfF?download=true)
 
 ---
 
