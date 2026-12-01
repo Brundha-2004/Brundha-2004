@@ -121,7 +121,7 @@
 | Certification | Issuing Organization | Date | Skills Gained | Verification |
 |---------------|----------------------|------|---------------|--------------|
 | **Python Internship** | NeoWeb Software Technology | 27 May 2024 – 12 June 2024 | Python Programming, Software Development, Problem Solving | [View Certificate](./Neoweb.jpeg) |
-| **Certified Java Full-Stack Developer** | GUVI Geek Network | July 2025 – September 2025 | Java, Spring Boot, React, MongoDB | [View Certificate](./GuviCertification1) |
+| **Certified Java Full-Stack Developer** | GUVI Geek Network | July 2025 – September 2025 | Java, Spring Boot, React, MongoDB | [View Certificate](./GuviCertification1.png) |
 
 </div>
 
