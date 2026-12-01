@@ -44,12 +44,9 @@ Enthusiastic and detail-oriented Full Stack Developer (Fresher) with hands-on ex
 
 ## CERTIFICATIONS
 
-- **Full Stack Developer – GUVI**  
-  📄## CERTIFICATIONS
-
 - **Certified Java Full-Stack Developer – GUVI**
   - Issued Date: October 16, 2025
-  📄  - [View Certificate](./Guvi.webp)
+    - [View Certificate](./GuviCertification.png)
 
 ---
 
