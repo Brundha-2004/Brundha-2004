@@ -142,7 +142,7 @@
 - **🚀 Certified Java Full-Stack Developer Course** 
   - *Platform: GUVI*
   - *Duration: July 2025 - September 2025*
-  - *Status: Upcoming*
+  - *Status: Completed*
 
 ---
 
